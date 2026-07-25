@@ -1,0 +1,6 @@
+{
+  "name": "AI Mock Interview App",
+  "description": "Practice technical interview questions with real-time AI feedback and webcam/audio support.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
